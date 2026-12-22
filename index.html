@@ -2,16 +2,45 @@
 <html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Dостоевский — фирменный стиль книжного магазина</title>
 <style>
 @font-face{font-family:Prata;src:url(prata.ttf)}@font-face{font-family:Jost;src:url(jost.ttf)}
-*{box-sizing:border-box}body{margin:0;background:#fcf0e0;color:#222c2c;font:18px/1.4 Jost,sans-serif}main,header,footer{width:min(90%,1320px);margin:auto}header,footer,nav,dialog aside{display:flex;align-items:center;justify-content:space-between;gap:2vw}header,footer{padding:20px 0;border-bottom:1px solid #9b6702;font-size:16px}footer{border-top:1px solid #9b6702;border-bottom:none}a,button{color:inherit;text-underline-offset:5px}nav a{text-decoration:none}a:hover,button:hover{color:#9b6702}h1,h2{font:400 min(13.5vw,195px)/1.15 Prata,serif;letter-spacing:-.055em;margin:.28em 0 .12em;text-align:center}h1:first-letter,small{color:#9b6702}p{text-align:center;margin:0 auto 2em;letter-spacing:.14em;text-transform:uppercase;font-size:clamp(12px,1.1vw,17px)}section{padding:6vw 0;border-top:1px solid #9b6702}section:first-child{padding-top:0;border:0}h2{font-size:clamp(34px,6vw,90px);text-align:left;margin:0 0 .65em}small{font:400 clamp(16px,2.6vw,40px) Prata;vertical-align:top;letter-spacing:0;margin-right:3vw}article{display:grid;grid-template-columns:1.55fr 1fr;align-items:center;gap:4vw}button{border:none;background:none;cursor:pointer;font:inherit;padding:0;min-height:44px}main button{display:block;width:100%;cursor:zoom-in}img{width:100%;display:block}button:focus-visible,a:focus-visible{outline:3px solid #2c2d80}#marks{background:#222c2c;color:#fcf0e0;padding:5vw}#marks small{color:#e6d3bb}#marks article{grid-template-columns:1fr 1.3fr}#posters article{grid-template-columns:1fr 1fr;margin-top:4vw}#posters>button{max-width:980px;margin:auto}dialog{border:none;background:#fcf0e0;padding:10px 0;width:100%;max-width:none;height:100dvh;max-height:none;color:inherit}dialog aside{height:64px;padding:0 4vw}dialog button{padding:0 8px}figure{margin:0;height:calc(100% - 64px);overflow:auto;display:grid;background:#a59483}figure img{height:100%;object-fit:contain;cursor:zoom-in;min-height:0}figure.big{display:block}figure.big img{height:auto;width:max(155vw,1100px);cursor:zoom-out}body:has(dialog[open]){overflow:hidden}
-@media(max-width:700px){header{flex-direction:column;gap:14px}nav{width:100%}article,#marks article,#posters article{grid-template-columns:1fr;gap:32px}section{padding:48px 0}#marks{padding:36px 5vw}h1{margin-top:42px}#print button:last-child{width:75%;margin:auto}dialog aside{font-size:15px;padding:0 1vw}footer{font-size:14px}}
+*{box-sizing:border-box}body{margin:0;background:#fcf0e0;color:#222c2c;font:18px/1.4 Jost,sans-serif}main,header,footer{width:min(90%,1320px);margin:auto}header,footer,nav,dialog aside{display:flex;align-items:center;justify-content:space-between;gap:2vw}header,footer{padding:20px 0;border-bottom:1px solid #9b6702;font-size:16px}footer{border-top:1px solid #9b6702;border-bottom:none}a,button{color:inherit;text-underline-offset:5px}nav a{text-decoration:none}a:hover,button:hover{color:#9b6702}html{scroll-snap-type:y mandatory}
+main{width:100%}
+.slide{height:100vh;height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;align-items:center;overflow:hidden}
+h1,h2{font:400 min(9vw,9vh)/1.2 Prata,serif;letter-spacing:-.05em;margin:2vh 0 0}
+h1:first-letter,small{color:#9b6702}
+p{margin:1vh 0;font-size:clamp(11px,1vw,17px);letter-spacing:.1em;text-transform:uppercase;text-align:center}
+h2{font-size:min(7vw,5vh);margin:4vh auto 0;width:min(92%,1320px)}
+small{font-size:.52em;vertical-align:top;margin-right:2vw;letter-spacing:0}
+#marks{background:#222c2c;color:#fcf0e0}#marks small{color:#e6d3bb}
+#print h2{position:absolute;clip-path:inset(100%);height:1px}
+button{border:none;background:none;cursor:pointer;font:inherit;padding:0;min-height:44px}
+main button{display:flex;align-items:center;justify-content:center;flex:1;min-height:0;width:min(94%,1500px);padding:5dvh 0;cursor:zoom-in}
+img{display:block;width:100%}
+main img{height:100%;object-fit:contain}
+header,footer{margin:0 auto;padding:2vh 0}
+button:focus-visible,a:focus-visible{outline:3px solid #2c2d80}dialog{border:none;background:#fcf0e0;padding:10px 0;width:100%;max-width:none;height:100dvh;max-height:none;color:inherit}dialog aside{height:64px;padding:0 4vw}dialog button{padding:0 8px}figure{margin:0;height:calc(100% - 64px);overflow:auto;display:grid;background:#a59483}figure img{height:100%;object-fit:contain;cursor:zoom-in;min-height:0}figure.big{display:block}figure.big img{height:auto;width:max(155vw,1100px);cursor:zoom... [truncated]
+@media(max-width:700px){header{flex-direction:column;gap:8px}nav{width:100%}footer{font-size:14px}dialog aside{font-size:15px;padding:0 1vw}}
+@media(max-height:500px){header span,p{display:none}header{justify-content:center}h1{font-size:7vh}}
 </style>
-<header id="top"><span>Книжный магазин</span><nav><a href="#print">Гравюры</a><a href="#posters">Афиши</a><a href="#marks">Стикеры</a><a href="#style">Стиль</a></nav></header>
-<main><h1>Dостоевский</h1><p>Фирменный стиль книжного магазина</p>
-<section id="print"><h2><small>01</small>Гравюры</h2><article><button><img src="0.webp" alt="Шесть гравюр книжных залов и читальных уголков"></button><button><img src="1.webp" alt="Гравюрный портрет Кирилла Назаренко"></button></article></section>
-<section id="posters"><h2><small>02</small>Афиши</h2><button><img src="2.webp" alt="Презентация книги Кирилла Назаренко „История России. Главное. От истоков до царства“"></button><article><button><img src="3.webp" alt="Афиша с кивером и саблей"></button><button><img src="4.webp" alt="Зимний вариант афиши"></button></article></section>
-<section id="marks"><h2><small>03</small>Стикеры</h2><article><button><img src="5.webp" alt="Литературные стикеры: машинка, перо, книга и знаки препинания"></button><button><img src="6.webp" alt="Шесть выражений лица Достоевского в рамке в форме буквы D"></button></article></section>
-<section id="style"><h2><small>04</small>Фирменный стиль</h2><button><img src="7.webp" alt="Палитра, шрифты Jost и Prata, закладки и навигация в магазине"></button></section></main>
-<footer>Москва, Кузнецкий Мост, 18/7<a href="#top">К началу ↑</a></footer>
+<main>
+<section id="print">
+<div class="slide"><header id="top"><span>Книжный магазин</span><nav><a href="#print">Гравюры</a><a href="#posters">Афиши</a><a href="#marks">Стикеры</a><a href="#style">Стиль</a></nav></header>
+<h1>Dостоевский</h1><p>Фирменный стиль книжного магазина</p>
+<h2><small>01</small>Гравюры</h2><button><img src="0.webp" alt="Шесть гравюр книжных залов и читальных уголков"></button></div>
+<div class="slide"><button><img src="1.webp" alt="Гравюрный портрет Кирилла Назаренко"></button></div>
+</section>
+<section id="posters">
+<div class="slide"><h2><small>02</small>Афиши</h2><button><img src="2.webp" alt="Презентация книги Кирилла Назаренко „История России. Главное. От истоков до царства“"></button></div>
+<div class="slide"><button><img src="3.webp" alt="Афиша с кивером и саблей"></button></div>
+<div class="slide"><button><img src="4.webp" alt="Зимний вариант афиши"></button></div>
+</section>
+<section id="marks">
+<div class="slide"><h2><small>03</small>Стикеры</h2><button><img src="5.webp" alt="Литературные стикеры: машинка, перо, книга и знаки препинания"></button></div>
+<div class="slide"><button><img src="6.webp" alt="Шесть выражений лица Достоевского в рамке в форме буквы D"></button></div>
+</section>
+<section id="style">
+<div class="slide"><h2><small>04</small>Фирменный стиль</h2><button><img src="7.webp" alt="Палитра, шрифты Jost и Prata, закладки и навигация в магазине"></button><footer>Москва, Кузнецкий Мост, 18/7<a href="#top">К началу ↑</a></footer></div>
+</section>
+</main>
 <dialog aria-label="Просмотр макетов"><aside><button id="prev">← Назад</button><span aria-live="polite"></span><button id="next">Далее →</button><button id="closeBtn">Закрыть</button></aside><figure><img src="0.webp" alt="Гравюры интерьеров"></figure></dialog>
 <script>
 const slides=[...document.querySelectorAll('main img')],box=document.querySelector('dialog'),frame=box.querySelector('figure'),pic=frame.firstElementChild;
